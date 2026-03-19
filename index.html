@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Urban Lock</title>
+
+<link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body onload="mostrarCategoria('onepiece')">
+
+<h1 class="titulo">Urban Lock</h1>
+<p class="lema">Protege tu estilo 🔒</p>
+
+<!-- BOTONES -->
+<div class="botones">
+<button onclick="mostrarCategoria('onepiece')">One Piece</button>
+<button onclick="mostrarCategoria('naruto')">Naruto</button>
+<button onclick="mostrarCategoria('dragon')">Dragon Ball</button>
+<button onclick="mostrarCategoria('kitty')">Hello Kitty</button>
+</div>
+
+<!-- ================= ONE PIECE ================= -->
+<div id="onepiece" class="categoria">
+<div class="contenedor">
+
+<div class="producto"><img src="onepiece1.jpg"><p>Mate</p><p>S/30</p><button onclick="agregarCarrito('One Piece Mate',30)">Agregar</button></div>
+<div class="producto"><img src="onepiece2.jpg"><p>Esmerilado</p><p>S/30</p><button onclick="agregarCarrito('One Piece Esmerilado',30)">Agregar</button></div>
+<div class="producto"><img src="onepiece3.jpg"><p>Antigolpes</p><p>S/30</p><button onclick="agregarCarrito('One Piece Antigolpes',30)">Agregar</button></div>
+<div class="producto"><img src="onepiece4.jpg"><p>Transparente</p><p>S/30</p><button onclick="agregarCarrito('One Piece Transparente',30)">Agregar</button></div>
+<div class="producto"><img src="onepiece5.jpg"><p>Zoro</p><p>S/30</p><button onclick="agregarCarrito('Zoro',30)">Agregar</button></div>
+
+</div>
+</div>
+
+<!-- ================= NARUTO ================= -->
+<div id="naruto" class="categoria">
+<div class="contenedor">
+
+<div class="producto"><img src="naruto1.jpg"><p>Naruto</p><p>S/30</p><button onclick="agregarCarrito('Naruto',30)">Agregar</button></div>
+<div class="producto"><img src="naruto2.jpg"><p>Pain</p><p>S/30</p><button onclick="agregarCarrito('Pain',30)">Agregar</button></div>
+<div class="producto"><img src="naruto3.jpg"><p>Sasuke</p><p>S/30</p><button onclick="agregarCarrito('Sasuke',30)">Agregar</button></div>
+<div class="producto"><img src="naruto4.jpg"><p>Itachi</p><p>S/30</p><button onclick="agregarCarrito('Itachi',30)">Agregar</button></div>
+<div class="producto"><img src="naruto5.jpg"><p>Ángel Negro</p><p>S/30</p><button onclick="agregarCarrito('Angel Negro',30)">Agregar</button></div>
+
+</div>
+</div>
+
+<!-- ================= DRAGON BALL ================= -->
+<div id="dragon" class="categoria">
+<div class="contenedor">
+
+<div class="producto"><img src="db1.jpg"><p>Vegeta</p><p>S/25</p><button onclick="agregarCarrito('Vegeta',25)">Agregar</button></div>
+<div class="producto"><img src="db2.jpg"><p>Minimalista</p><p>S/25</p><button onclick="agregarCarrito('Minimalista',25)">Agregar</button></div>
+<div class="producto"><img src="db3.jpg"><p>Trunks</p><p>S/25</p><button onclick="agregarCarrito('Trunks',25)">Agregar</button></div>
+<div class="producto"><img src="db4.jpg"><p>Vegeta Premium</p><p>S/30</p><button onclick="agregarCarrito('Vegeta Premium',30)">Agregar</button></div>
+<div class="producto"><img src="db5.jpg"><p>Gohan</p><p>S/25</p><button onclick="agregarCarrito('Gohan',25)">Agregar</button></div>
+
+</div>
+</div>
+
+<!-- ================= HELLO KITTY ================= -->
+<div id="kitty" class="categoria">
+<div class="contenedor">
+
+<div class="producto"><img src="hk1.jpg"><p>Hello Kitty Fresa</p><p>S/25</p><button onclick="agregarCarrito('HK Fresa',25)">Agregar</button></div>
+<div class="producto"><img src="hk2.jpg"><p>Dinero</p><p>S/25</p><button onclick="agregarCarrito('HK Dinero',25)">Agregar</button></div>
+<div class="producto"><img src="hk3.jpg"><p>Grafiti</p><p>S/30</p><button onclick="agregarCarrito('HK Grafiti',30)">Agregar</button></div>
+<div class="producto"><img src="hk4.jpg"><p>Mate</p><p>S/25</p><button onclick="agregarCarrito('HK Mate',25)">Agregar</button></div>
+<div class="producto"><img src="hk5.jpg"><p>Elegante</p><p>S/30</p><button onclick="agregarCarrito('HK Elegante',30)">Agregar</button></div>
+
+</div>
+</div>
+
+<!-- 🛒 CARRITO -->
+<div class="carrito">
+<h2>🛒 Carrito</h2>
+<ul id="listaCarrito"></ul>
+<p id="total"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+body{
+background: linear-gradient(135deg,#000,#0a0f2c);
+color:white;
+font-family:Arial;
+margin:0;
+text-align:center;
+}
+
+/* TITULO */
+.titulo{
+font-family:'ADLaM Display';
+font-size:40px;
+margin-top:10px;
+}
+
+.lema{
+font-size:14px;
+color:#aaa;
+}
+
+/* BOTONES */
+.botones{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.botones button{
+padding:10px 15px;
+border:none;
+border-radius:25px;
+background:#111;
+color:white;
+cursor:pointer;
+transition:0.3s;
+font-size:14px;
+}
+
+.botones button:hover{
+background:#00bfff;
+}
+
+/* GRID NORMAL (PC) */
+.contenedor{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:15px;
+padding:15px;
+}
+
+/* PRODUCTO */
+.producto{
+background:rgba(255,255,255,0.05);
+padding:10px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.producto img{
+width:100%;
+border-radius:10px;
+}
+
+.producto:hover{
+transform:scale(1.05);
+}
+
+/* CATEGORIAS */
+.categoria{
+display:none;
+}
+
+/* CARRITO */
+.carrito{
+margin:15px;
+padding:15px;
+background:#111;
+border-radius:15px;
+font-size:14px;
+}
+
+/* 📱 RESPONSIVE */
+@media(max-width:900px){
+.contenedor{
+grid-template-columns:repeat(3,1fr);
+}
+}
+
+@media(max-width:600px){
+.contenedor{
+grid-template-columns:repeat(2,1fr);
+}
+
+.titulo{
+font-size:28px;
+}
+
+.botones button{
+font-size:12px;
+padding:8px;
+}
+}
+
+@media(max-width:400px){
+.contenedor{
+grid-template-columns:1fr;
+}
+}
